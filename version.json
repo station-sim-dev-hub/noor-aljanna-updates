@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/noor-aljanna-updates/main/noor-aljanna-1.1.0.apk",
-  "sha256": "14caf80d47ac67797999811dd4b6da0ea0c9bea29ec07fe146ba5f85bc536fea",
-  "size": 623480,
-  "notes": "مكتبة الأصوات: استمع لأي مؤذن قبل التنزيل، نزّل صوته، واختر صوتًا لكل صلاة، وصوتًا للإقامة. تلاوات القرآن بصوت ثمانية قراء. وإصلاح صياغة المدد بالعربية."
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/noor-aljanna-updates/main/noor-aljanna-1.2.0.apk",
+  "sha256": "83ddd60475edeccaf3859fc9842fd0e357f4f554b094cebee36dcf210c0086ec",
+  "size": 627576,
+  "notes": "القرآن أصبح مكتبة كاملة: لكل قارئ قسم خاص فيه سوره، تستمع أو تنزّل السورة لتعمل بدون إنترنت، مع بيان ما نُزِّل. والإعدادات صارت أقسامًا واضحة."
 }
