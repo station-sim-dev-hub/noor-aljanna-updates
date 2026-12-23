@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/noor-aljanna-updates/main/noor-aljanna-1.2.0.apk",
-  "sha256": "83ddd60475edeccaf3859fc9842fd0e357f4f554b094cebee36dcf210c0086ec",
-  "size": 627576,
-  "notes": "القرآن أصبح مكتبة كاملة: لكل قارئ قسم خاص فيه سوره، تستمع أو تنزّل السورة لتعمل بدون إنترنت، مع بيان ما نُزِّل. والإعدادات صارت أقسامًا واضحة."
+  "versionCode": 4,
+  "versionName": "1.2.1",
+  "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/noor-aljanna-updates/main/noor-aljanna-1.2.1.apk",
+  "sha256": "009e3c2758c2afe4118ccc98cc8f07d20968fb1f1a0b66e1e41aa05177a47306",
+  "size": 631672,
+  "notes": "القرآن مكتبة كاملة لكل قارئ: سوره، الاستماع، وتنزيل السورة لتعمل بدون إنترنت بعد أن يعرض لك حجمها. والإعدادات أقسام واضحة."
 }
